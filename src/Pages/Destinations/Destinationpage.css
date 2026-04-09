@@ -1,0 +1,18 @@
+.destinations-container{
+    padding: 30px;
+}
+
+.destinations-title{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Grid Layout */
+
+.destinations-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}

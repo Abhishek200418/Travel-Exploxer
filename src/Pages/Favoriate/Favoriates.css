@@ -1,0 +1,16 @@
+.favorites-container{
+    padding: 30px;
+}
+
+.favorites-title{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+.favorites-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+    gap: 20px;
+}
